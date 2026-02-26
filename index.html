@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>User Management</h1>
+            <p>Create, view, update, and delete users.</p>
+        </header>
+
+        <section class="form-section">
+            <form id="userForm">
+                <input type="hidden" id="userId" name="id">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="enter@email.com" required>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">Create User</button>
+                    <button type="button" id="cancelBtn" class="hidden">Cancel</button>
+                </div>
+            </form>
+            <div id="message" class="message hidden"></div>
+        </section>
+
+        <section class="list-section">
+            <h2>All Users</h2>
+            <div class="table-container">
+                <table id="usersTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Email</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Users will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+            <div id="loading" class="hidden">Loading...</div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
